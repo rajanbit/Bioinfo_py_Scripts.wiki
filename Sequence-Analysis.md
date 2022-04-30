@@ -1,0 +1,55 @@
+### gc_percent.py
+This script take FASTA file as input and return the GC content
+```
+$ python gc_percent.py <FASTA_File>
+```
+### k-mer_constructor.py
+This script take Fasta file as input and produce all the K-mers of length specified by the user
+```
+$ python k-mer_constructor.py <FASTA_File>
+```
+### random_seq_generator.py
+This script take sequence-type and sequence-length as input and produce random-nucleotide-sequence in FASTA format
+```
+$ python random_seq_generator.py
+```
+### base_composition.py
+This script take DNA fasta file or multi fasta file as input and create base_composition.tsv file
+```
+$ python base_composition.py <Fasta/Multi_fasta File>
+```
+### translate.py
+This script take DNA sequence fasta file and produce amino acid sequences in three different frames for each strand
+```
+$ python translate.py <FASTA_File>
+```
+### consensus.py
+This script take multi fasta file as input and generate consensus_matrix
+```
+$ python consensus.py <multi_fasta_file>
+```
+### prototype_aligner1.py
+This script takes fasta file with two sequences of same length as input and perform ungapped global alignment
+```
+$ python prototype_aligner1.py <file.fasta>
+```
+### prot_mol_weight_calculator.py
+Program to calculate protein(s) molecular weight from the amino acid sequence(s) in Fasta/Multi_Fasta file
+```
+$ python prot_mol_weight_calculator.py prot.fasta
+```
+### PSSM.py
+Create PSSM (Position-Specific Scoring Matrix) from multi fasta DNA sequences
+```
+$ python PSSM.py <multi.fasta>
+```
+### temp_to_cod.py
+Input template sequence and convert it to coding sequence
+```
+$ python temp_to_cod.py
+```
+### alignment2consensus.py
+Generate consensus sequence from Multiple Sequence Alignment (MSA) file
+```
+$ python alignment2consensus.py <seq.aln>
+```
