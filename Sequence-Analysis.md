@@ -54,3 +54,8 @@ Generate consensus sequence from Multiple Sequence Alignment (MSA) file
 ```
 $ python alignment2consensus.py <seq.aln>
 ```
+### orf_analyzer.py
+Generate nucleotide, GC/AT, codon and amino acid composition plots for given ORF sequence in FASTA format
+```
+$ python orf_analyzer.py <seq.fasta>
+```
