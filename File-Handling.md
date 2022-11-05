@@ -97,3 +97,13 @@ Convert Multiple Sequence Alignment (MSA) file in Clustal Omega format to .tsv f
 ```
 $ python clustal_to_tsv.py <file.clustal_num>
 ```
+### fasta2db_feed.py
+Feed sequence data as hash into MySQL database using python connector
+```
+$ python fasta2db_feed.py <sequence.fasta>
+```
+### mysqldb_find.py
+Feed a hash into MySQL database using python connector
+```
+$ python mysqldb_find.py
+```
