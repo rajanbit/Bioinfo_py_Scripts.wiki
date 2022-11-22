@@ -9,6 +9,13 @@ This script take Fasta file as input and produce all the K-mers of length specif
 ```
 $ python k-mer_constructor.py <FASTA_File>
 ```
+### kmer_constructor-1.py
+This script takes FASTA file as input and create overlapping/non-overlapping k-mers of length(s) specified by the user 
+```
+$ python kmer_constructor-1.py <seq.fasta> <kmer_size> <kmer_type>
+kmer_size: 3 or 3..7
+kmer_type: -N/-O for Non-overlapping/Overlapping
+```
 ### random_seq_generator.py
 This script take sequence-type and sequence-length as input and produce random-nucleotide-sequence in FASTA format
 ```
