@@ -107,3 +107,8 @@ Feed a hash into MySQL database using python connector
 ```
 $ python mysqldb_find.py
 ```
+### fastq2fasta.py
+Convert sequences in FASTQ format to FASTA format
+```
+$ python fastq2fasta.py <seq.fastq>
+```
