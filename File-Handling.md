@@ -112,3 +112,7 @@ Convert sequences in FASTQ format to FASTA format
 ```
 $ python fastq2fasta.py <seq.fastq>
 ```
+### fasta2fastq.py
+```
+$ python fasta2fastq.py -f <sequence.fasta> -l <read_length> -x <coverage> -o <sequence.fastq>
+```
