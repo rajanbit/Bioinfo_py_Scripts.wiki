@@ -66,3 +66,8 @@ Generate nucleotide, GC/AT, codon and amino acid composition plots for given ORF
 ```
 $ python orf_analyzer.py <seq.fasta>
 ```
+### hydrophobicity_plot.py
+Calculate and plot hydrophobicity of a given peptide/protein sequence using Kyte-Doolittle scale
+``` 
+$ python hydrophobicity_plot.py prot.fasta
+```
