@@ -12,3 +12,8 @@ This script take DNA sequence as input and print the DNA_helix
 ```
 $ python dna_helix_visualizer.py
 ```
+### streamlit_base_comp.py
+This script launch a local web app that calculates and plot the base composition from FASTA or multi FASTA file
+```
+$ streamlit run streamlit_base_comp.py
+```
