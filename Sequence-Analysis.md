@@ -71,3 +71,8 @@ Calculate and plot hydrophobicity of a given peptide/protein sequence using Kyte
 ``` 
 $ python hydrophobicity_plot.py prot.fasta
 ```
+### aa_comp.py
+Create stacked barplot for each amino acid position showing sequence conservation
+```
+$ python aa_comp.py aligned_seq.fasta
+```
