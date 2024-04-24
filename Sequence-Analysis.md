@@ -76,3 +76,8 @@ Create stacked barplot for each amino acid position showing sequence conservatio
 ```
 $ python aa_comp.py aligned_seq.fasta
 ```
+### random_seq_generator-1.py
+Generate random nucleotide sequence with given length and GC frequency 
+```
+$ python random_seq_generator-1.py
+```
